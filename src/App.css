@@ -1,0 +1,363 @@
+.app {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem 3rem;
+  text-align: left;
+}
+
+.header {
+  margin-bottom: 1.75rem;
+}
+
+.header h1 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 0.5rem;
+  color: var(--text-heading);
+}
+
+.lede {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.panel {
+  border: 1px solid var(--border-soft);
+  border-radius: 14px;
+  padding: 1.15rem 1.25rem 1.3rem;
+  margin-bottom: 1rem;
+  background: var(--panel-bg);
+  box-shadow: var(--panel-shadow);
+}
+
+.panel h2 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.65rem;
+  color: var(--text-heading);
+}
+
+.field-row {
+  margin-bottom: 0.75rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: var(--text-muted);
+}
+
+.input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5rem 0.65rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--input-bg);
+  color: var(--text);
+}
+
+.input:focus {
+  outline: 2px solid rgba(91, 156, 245, 0.35);
+  outline-offset: 1px;
+  border-color: #b8d4fb;
+}
+
+.input.narrow {
+  max-width: 10rem;
+}
+
+.input.block {
+  width: 100%;
+  resize: vertical;
+  min-height: 4rem;
+}
+
+.input.mono {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+}
+
+.inline {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.inline .grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.seller-select-row {
+  align-items: stretch;
+}
+
+.sellers-error {
+  margin-top: 0.5rem;
+  max-height: 6rem;
+  overflow: auto;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+  flex-wrap: nowrap;
+}
+
+.actions.wrap {
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.52rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  text-decoration: none;
+  box-shadow: 0 1px 2px rgba(60, 120, 200, 0.12);
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(1.04);
+  box-shadow: 0 2px 6px rgba(60, 120, 200, 0.18);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn.secondary {
+  background: var(--btn-secondary-bg);
+  color: var(--btn-secondary-fg);
+  border: 1px solid var(--btn-secondary-border);
+  box-shadow: none;
+}
+
+.btn.secondary:hover:not(:disabled) {
+  background: #e4eaf3;
+  box-shadow: none;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0 0 0.75rem;
+  line-height: 1.45;
+}
+
+.hint code {
+  font-size: 0.78rem;
+}
+
+.result-block {
+  margin-top: 0.75rem;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(120, 140, 165, 0.22);
+  backdrop-filter: blur(3px);
+}
+
+.modal-dialog {
+  width: 100%;
+  max-width: 26rem;
+  max-height: min(90vh, 36rem);
+  overflow: auto;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 12px 40px rgba(55, 85, 120, 0.12),
+    0 4px 12px rgba(55, 85, 120, 0.06);
+}
+
+.modal-dialog-wide {
+  max-width: min(34rem, 100vw - 2rem);
+}
+
+.modal-dialog-ticket-sso {
+  max-width: min(52rem, calc(100vw - 1.5rem));
+  width: 100%;
+  max-height: min(92vh, 880px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ticket-modal-iframe-wrap {
+  flex: 1 1 auto;
+  min-height: min(52vh, 520px);
+  height: min(58vh, 620px);
+  margin-top: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--input-bg);
+}
+
+.ticket-modal-iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: min(52vh, 520px);
+  border: 0;
+}
+
+.modal-actions-compact {
+  margin-top: 0.75rem;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.modal-actions-compact .btn,
+.modal-actions-compact .modal-btn-full {
+  width: auto;
+  flex: 1 1 auto;
+  min-width: 8rem;
+}
+
+.modal-title {
+  margin: 0 0 0.65rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.modal-body {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+}
+
+.modal-body code {
+  font-size: 0.82rem;
+}
+
+.modal-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.modal-actions .btn,
+.modal-actions .modal-btn-full {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  justify-content: center;
+}
+
+.modal-btn-full {
+  text-decoration: none;
+}
+
+.modal-details {
+  margin-top: 1rem;
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+}
+
+.modal-details-summary {
+  cursor: pointer;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  user-select: none;
+}
+
+.modal-url {
+  margin-top: 0.5rem;
+}
+
+.modal-footer-hint {
+  margin: 0.85rem 0 0;
+}
+
+.modal-error {
+  margin: 0.5rem 0 0;
+  max-height: 8rem;
+  overflow: auto;
+}
+
+.ticket-login-banner {
+  padding-top: 0.25rem;
+}
+
+.token-preview {
+  display: block;
+  padding: 0.5rem;
+  background: var(--code-bg);
+  border-radius: 6px;
+  word-break: break-all;
+  font-size: 0.78rem;
+}
+
+.error,
+.success {
+  margin: 0.65rem 0 0;
+  padding: 0.65rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: var(--mono);
+}
+
+.error {
+  background: var(--err-bg);
+  color: var(--err-fg);
+  border: 1px solid var(--err-border);
+}
+
+.success {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+  border: 1px solid var(--ok-border);
+}
+
+.ok {
+  color: var(--ok-fg);
+  font-weight: 500;
+}
+
+.warn {
+  color: var(--warn-fg);
+  font-weight: 500;
+}
+
+.footer {
+  margin-top: 1.5rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.footer p {
+  margin: 0;
+}

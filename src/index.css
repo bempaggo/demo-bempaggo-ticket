@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light;
+
+  --text: #3d4a5c;
+  --text-heading: #2c3848;
+  --text-muted: #7a8799;
+  --border: #e6eaf0;
+  --border-soft: #eef2f7;
+  --bg: #f4f7fb;
+  --panel-bg: #ffffff;
+  --input-bg: #fbfcfe;
+  --code-bg: #eef3f9;
+  --mono: ui-monospace, 'Cascadia Code', 'Source Code Pro', monospace;
+
+  --btn-bg: #5b9cf5;
+  --btn-fg: #ffffff;
+  --btn-secondary-bg: #eef2f8;
+  --btn-secondary-fg: #4a5568;
+  --btn-secondary-border: #dde4ee;
+
+  --err-bg: #fff8f8;
+  --err-fg: #c44c4c;
+  --err-border: #fad4d4;
+  --ok-bg: #f4fcf7;
+  --ok-fg: #2d8a54;
+  --ok-border: #c8ead4;
+  --warn-fg: #c17a2d;
+
+  --panel-shadow: 0 1px 2px rgba(45, 70, 100, 0.04),
+    0 4px 16px rgba(45, 70, 100, 0.06);
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.45;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: var(--code-bg);
+  padding: 0.12em 0.38em;
+  border-radius: 5px;
+  color: var(--text-heading);
+}
